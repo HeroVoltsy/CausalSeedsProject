@@ -1,0 +1,193 @@
+block_id,tray_id,day,timepoint,ppfd_umol_m2_s,soil_moisture,soil_temperature_c,sensor_id,operator,measurement_type
+B01,T001,0,09:00,,,,,,PPFD
+B01,T001,0,12:00,,,,,,PPFD
+B01,T001,0,15:00,,,,,,PPFD
+B01,T002,0,09:00,,,,,,PPFD
+B01,T002,0,12:00,,,,,,PPFD
+B01,T002,0,15:00,,,,,,PPFD
+B01,T003,0,09:00,,,,,,PPFD
+B01,T003,0,12:00,,,,,,PPFD
+B01,T003,0,15:00,,,,,,PPFD
+B01,T004,0,09:00,,,,,,PPFD
+B01,T004,0,12:00,,,,,,PPFD
+B01,T004,0,15:00,,,,,,PPFD
+B02,T005,0,09:00,,,,,,PPFD
+B02,T005,0,12:00,,,,,,PPFD
+B02,T005,0,15:00,,,,,,PPFD
+B02,T006,0,09:00,,,,,,PPFD
+B02,T006,0,12:00,,,,,,PPFD
+B02,T006,0,15:00,,,,,,PPFD
+B02,T007,0,09:00,,,,,,PPFD
+B02,T007,0,12:00,,,,,,PPFD
+B02,T007,0,15:00,,,,,,PPFD
+B02,T008,0,09:00,,,,,,PPFD
+B02,T008,0,12:00,,,,,,PPFD
+B02,T008,0,15:00,,,,,,PPFD
+B03,T009,0,09:00,,,,,,PPFD
+B03,T009,0,12:00,,,,,,PPFD
+B03,T009,0,15:00,,,,,,PPFD
+B03,T010,0,09:00,,,,,,PPFD
+B03,T010,0,12:00,,,,,,PPFD
+B03,T010,0,15:00,,,,,,PPFD
+B03,T011,0,09:00,,,,,,PPFD
+B03,T011,0,12:00,,,,,,PPFD
+B03,T011,0,15:00,,,,,,PPFD
+B03,T012,0,09:00,,,,,,PPFD
+B03,T012,0,12:00,,,,,,PPFD
+B03,T012,0,15:00,,,,,,PPFD
+B04,T013,0,09:00,,,,,,PPFD
+B04,T013,0,12:00,,,,,,PPFD
+B04,T013,0,15:00,,,,,,PPFD
+B04,T014,0,09:00,,,,,,PPFD
+B04,T014,0,12:00,,,,,,PPFD
+B04,T014,0,15:00,,,,,,PPFD
+B04,T015,0,09:00,,,,,,PPFD
+B04,T015,0,12:00,,,,,,PPFD
+B04,T015,0,15:00,,,,,,PPFD
+B04,T016,0,09:00,,,,,,PPFD
+B04,T016,0,12:00,,,,,,PPFD
+B04,T016,0,15:00,,,,,,PPFD
+B05,T017,0,09:00,,,,,,PPFD
+B05,T017,0,12:00,,,,,,PPFD
+B05,T017,0,15:00,,,,,,PPFD
+B05,T018,0,09:00,,,,,,PPFD
+B05,T018,0,12:00,,,,,,PPFD
+B05,T018,0,15:00,,,,,,PPFD
+B05,T019,0,09:00,,,,,,PPFD
+B05,T019,0,12:00,,,,,,PPFD
+B05,T019,0,15:00,,,,,,PPFD
+B05,T020,0,09:00,,,,,,PPFD
+B05,T020,0,12:00,,,,,,PPFD
+B05,T020,0,15:00,,,,,,PPFD
+B06,T021,0,09:00,,,,,,PPFD
+B06,T021,0,12:00,,,,,,PPFD
+B06,T021,0,15:00,,,,,,PPFD
+B06,T022,0,09:00,,,,,,PPFD
+B06,T022,0,12:00,,,,,,PPFD
+B06,T022,0,15:00,,,,,,PPFD
+B06,T023,0,09:00,,,,,,PPFD
+B06,T023,0,12:00,,,,,,PPFD
+B06,T023,0,15:00,,,,,,PPFD
+B06,T024,0,09:00,,,,,,PPFD
+B06,T024,0,12:00,,,,,,PPFD
+B06,T024,0,15:00,,,,,,PPFD
+B07,T025,0,09:00,,,,,,PPFD
+B07,T025,0,12:00,,,,,,PPFD
+B07,T025,0,15:00,,,,,,PPFD
+B07,T026,0,09:00,,,,,,PPFD
+B07,T026,0,12:00,,,,,,PPFD
+B07,T026,0,15:00,,,,,,PPFD
+B07,T027,0,09:00,,,,,,PPFD
+B07,T027,0,12:00,,,,,,PPFD
+B07,T027,0,15:00,,,,,,PPFD
+B07,T028,0,09:00,,,,,,PPFD
+B07,T028,0,12:00,,,,,,PPFD
+B07,T028,0,15:00,,,,,,PPFD
+B08,T029,0,09:00,,,,,,PPFD
+B08,T029,0,12:00,,,,,,PPFD
+B08,T029,0,15:00,,,,,,PPFD
+B08,T030,0,09:00,,,,,,PPFD
+B08,T030,0,12:00,,,,,,PPFD
+B08,T030,0,15:00,,,,,,PPFD
+B08,T031,0,09:00,,,,,,PPFD
+B08,T031,0,12:00,,,,,,PPFD
+B08,T031,0,15:00,,,,,,PPFD
+B08,T032,0,09:00,,,,,,PPFD
+B08,T032,0,12:00,,,,,,PPFD
+B08,T032,0,15:00,,,,,,PPFD
+B01,T001,0,09:00,,,,,,Soil moisture
+B01,T001,1,09:00,,,,,,Soil moisture
+B01,T002,0,09:00,,,,,,Soil moisture
+B01,T002,1,09:00,,,,,,Soil moisture
+B01,T003,0,09:00,,,,,,Soil moisture
+B01,T003,1,09:00,,,,,,Soil moisture
+B01,T004,0,09:00,,,,,,Soil moisture
+B01,T004,1,09:00,,,,,,Soil moisture
+B02,T005,0,09:00,,,,,,Soil moisture
+B02,T005,1,09:00,,,,,,Soil moisture
+B02,T006,0,09:00,,,,,,Soil moisture
+B02,T006,1,09:00,,,,,,Soil moisture
+B02,T007,0,09:00,,,,,,Soil moisture
+B02,T007,1,09:00,,,,,,Soil moisture
+B02,T008,0,09:00,,,,,,Soil moisture
+B02,T008,1,09:00,,,,,,Soil moisture
+B03,T009,0,09:00,,,,,,Soil moisture
+B03,T009,1,09:00,,,,,,Soil moisture
+B03,T010,0,09:00,,,,,,Soil moisture
+B03,T010,1,09:00,,,,,,Soil moisture
+B03,T011,0,09:00,,,,,,Soil moisture
+B03,T011,1,09:00,,,,,,Soil moisture
+B03,T012,0,09:00,,,,,,Soil moisture
+B03,T012,1,09:00,,,,,,Soil moisture
+B04,T013,0,09:00,,,,,,Soil moisture
+B04,T013,1,09:00,,,,,,Soil moisture
+B04,T014,0,09:00,,,,,,Soil moisture
+B04,T014,1,09:00,,,,,,Soil moisture
+B04,T015,0,09:00,,,,,,Soil moisture
+B04,T015,1,09:00,,,,,,Soil moisture
+B04,T016,0,09:00,,,,,,Soil moisture
+B04,T016,1,09:00,,,,,,Soil moisture
+B05,T017,0,09:00,,,,,,Soil moisture
+B05,T017,1,09:00,,,,,,Soil moisture
+B05,T018,0,09:00,,,,,,Soil moisture
+B05,T018,1,09:00,,,,,,Soil moisture
+B05,T019,0,09:00,,,,,,Soil moisture
+B05,T019,1,09:00,,,,,,Soil moisture
+B05,T020,0,09:00,,,,,,Soil moisture
+B05,T020,1,09:00,,,,,,Soil moisture
+B06,T021,0,09:00,,,,,,Soil moisture
+B06,T021,1,09:00,,,,,,Soil moisture
+B06,T022,0,09:00,,,,,,Soil moisture
+B06,T022,1,09:00,,,,,,Soil moisture
+B06,T023,0,09:00,,,,,,Soil moisture
+B06,T023,1,09:00,,,,,,Soil moisture
+B06,T024,0,09:00,,,,,,Soil moisture
+B06,T024,1,09:00,,,,,,Soil moisture
+B07,T025,0,09:00,,,,,,Soil moisture
+B07,T025,1,09:00,,,,,,Soil moisture
+B07,T026,0,09:00,,,,,,Soil moisture
+B07,T026,1,09:00,,,,,,Soil moisture
+B07,T027,0,09:00,,,,,,Soil moisture
+B07,T027,1,09:00,,,,,,Soil moisture
+B07,T028,0,09:00,,,,,,Soil moisture
+B07,T028,1,09:00,,,,,,Soil moisture
+B08,T029,0,09:00,,,,,,Soil moisture
+B08,T029,1,09:00,,,,,,Soil moisture
+B08,T030,0,09:00,,,,,,Soil moisture
+B08,T030,1,09:00,,,,,,Soil moisture
+B08,T031,0,09:00,,,,,,Soil moisture
+B08,T031,1,09:00,,,,,,Soil moisture
+B08,T032,0,09:00,,,,,,Soil moisture
+B08,T032,1,09:00,,,,,,Soil moisture
+B01,T001,0,12:00,,,,,,Soil temperature
+B01,T002,0,12:00,,,,,,Soil temperature
+B01,T003,0,12:00,,,,,,Soil temperature
+B01,T004,0,12:00,,,,,,Soil temperature
+B02,T005,0,12:00,,,,,,Soil temperature
+B02,T006,0,12:00,,,,,,Soil temperature
+B02,T007,0,12:00,,,,,,Soil temperature
+B02,T008,0,12:00,,,,,,Soil temperature
+B03,T009,0,12:00,,,,,,Soil temperature
+B03,T010,0,12:00,,,,,,Soil temperature
+B03,T011,0,12:00,,,,,,Soil temperature
+B03,T012,0,12:00,,,,,,Soil temperature
+B04,T013,0,12:00,,,,,,Soil temperature
+B04,T014,0,12:00,,,,,,Soil temperature
+B04,T015,0,12:00,,,,,,Soil temperature
+B04,T016,0,12:00,,,,,,Soil temperature
+B05,T017,0,12:00,,,,,,Soil temperature
+B05,T018,0,12:00,,,,,,Soil temperature
+B05,T019,0,12:00,,,,,,Soil temperature
+B05,T020,0,12:00,,,,,,Soil temperature
+B06,T021,0,12:00,,,,,,Soil temperature
+B06,T022,0,12:00,,,,,,Soil temperature
+B06,T023,0,12:00,,,,,,Soil temperature
+B06,T024,0,12:00,,,,,,Soil temperature
+B07,T025,0,12:00,,,,,,Soil temperature
+B07,T026,0,12:00,,,,,,Soil temperature
+B07,T027,0,12:00,,,,,,Soil temperature
+B07,T028,0,12:00,,,,,,Soil temperature
+B08,T029,0,12:00,,,,,,Soil temperature
+B08,T030,0,12:00,,,,,,Soil temperature
+B08,T031,0,12:00,,,,,,Soil temperature
+B08,T032,0,12:00,,,,,,Soil temperature

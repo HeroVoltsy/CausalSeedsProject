@@ -1,0 +1,441 @@
+true_effect,replicate,seed,method,estimate,se,p,lower,upper,converged,n,error
+0.0,0,20261220,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,0,20261220,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.0,1,20261221,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,1,20261221,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.0,2,20261222,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,2,20261222,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.0,3,20261223,mixed,0.47437353375209496,0.39939364049345705,0.23493809821032885,-0.30842361726941897,1.2571706847736088,True,125,
+0.0,3,20261223,block_fixed,0.46612623873424597,0.3543654693896547,0.1883812875219154,-0.2284173186341082,1.1606697961026002,True,125,
+0.0,4,20261224,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,4,20261224,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.0,5,20261225,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,5,20261225,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+0.0,6,20261226,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,6,20261226,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+0.0,7,20261227,mixed,0.2696093857620519,0.3945254719090717,0.49436904625928413,-0.5036463301633975,1.0428651016875012,True,128,
+0.0,7,20261227,block_fixed,0.2485424384756476,0.34876174547250044,0.47606701233860305,-0.43501802183577853,0.9321028987870738,True,128,
+0.0,8,20261228,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,8,20261228,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.0,9,20261229,mixed,0.3361919778019187,0.3018863000938534,0.26543462777399107,-0.25549429780808475,0.9278782534119221,True,128,
+0.0,9,20261229,block_fixed,0.3361195778218691,0.26920245843223134,0.21182040014651715,-0.1915075452549453,0.8637467008986834,True,128,
+0.0,10,20261230,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,10,20261230,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.0,11,20261231,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,11,20261231,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+0.0,12,20261232,mixed,-0.4534669396768037,0.325323151841962,0.1633487342204526,-1.0910886006241045,0.1841547212704971,True,128,
+0.0,12,20261232,block_fixed,-0.4593022886473004,0.28751833340840477,0.11016068801083485,-1.022827867022753,0.10422328972815231,True,128,
+0.0,13,20261233,mixed,,,,,,False,125,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,13,20261233,block_fixed,,,,,,False,125,The weights and list don't have the same length.
+0.0,14,20261234,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,14,20261234,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.0,15,20261235,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,15,20261235,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.0,16,20261236,mixed,-0.05320369999370344,0.46030333425435327,0.9079822450774663,-0.955381657095938,0.8489742571085311,True,124,
+0.0,16,20261236,block_fixed,-0.07236858672045687,0.40081811279635426,0.8567190884617295,-0.8579576521526242,0.7132204787117105,True,124,
+0.0,17,20261237,mixed,0.07791914958431766,0.3370129707989123,0.8171553944189583,-0.5826141355043993,0.7384524346730347,True,125,
+0.0,17,20261237,block_fixed,0.07571744498290311,0.30200955731285534,0.8020367186640679,-0.5162104103371786,0.6676453003029849,True,125,
+0.0,18,20261238,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,18,20261238,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.0,19,20261239,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,19,20261239,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.0,20,20261240,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,20,20261240,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+0.0,21,20261241,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,21,20261241,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.0,22,20261242,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,22,20261242,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.0,23,20261243,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,23,20261243,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+0.0,24,20261244,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.0,24,20261244,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.5,0,30261220,mixed,-0.22695367112079293,0.4286114585970933,0.5964523278765554,-1.0670166933322764,0.6131093510906905,True,128,
+0.5,0,30261220,block_fixed,-0.2318232990624698,0.3894259723130145,0.55164635783043,-0.9950841794404705,0.5314375813155309,True,128,
+0.5,1,30261221,mixed,-1.1801363405872465,0.40461356154561057,0.0035375594012662464,-1.9731643488731239,-0.3871083323013692,True,127,
+0.5,1,30261221,block_fixed,-1.1840623122773628,0.3608142511122296,0.0010320544592880637,-1.8912452495661238,-0.47687937498860167,True,127,
+0.5,2,30261222,mixed,-0.3726572805631525,0.3080716175866088,0.22641515692728664,-0.976466555691902,0.23115199456559699,False,127,
+0.5,2,30261222,block_fixed,-0.3704182254265067,0.31636547866373377,0.2416569095826916,-0.9904831695591998,0.24964671870618638,True,127,
+0.5,3,30261223,mixed,-0.6867376571241193,0.35266757403133436,0.05150282518219303,-1.377953400740648,0.004478086492409328,True,128,
+0.5,3,30261223,block_fixed,-0.6842684184426534,0.3140100762842236,0.029322097130310792,-1.2997168587424066,-0.0688199781429002,True,128,
+0.5,4,30261224,mixed,-0.514074712671433,0.3267530005539152,0.11565346562174383,-1.154498825597503,0.12634940025463715,True,127,
+0.5,4,30261224,block_fixed,-0.5091140778246666,0.30462772672977106,0.0946690741319541,-1.1061734509073273,0.08794529525799422,True,127,
+0.5,5,30261225,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,5,30261225,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,6,30261226,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,6,30261226,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,7,30261227,mixed,-0.9738370299445156,0.35835449704142996,0.006577233864675236,-1.6761989378436837,-0.2714751220453475,True,126,
+0.5,7,30261227,block_fixed,-0.9768553071928916,0.3167768164097087,0.0020442056562974186,-1.5977264584931774,-0.3559841558926058,True,126,
+0.5,8,30261228,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,8,30261228,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.5,9,30261229,mixed,,,,,,False,125,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,9,30261229,block_fixed,,,,,,False,125,The weights and list don't have the same length.
+0.5,10,30261230,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,10,30261230,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,11,30261231,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,11,30261231,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,12,30261232,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,12,30261232,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,13,30261233,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,13,30261233,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,14,30261234,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,14,30261234,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.5,15,30261235,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,15,30261235,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,16,30261236,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,16,30261236,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,17,30261237,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,17,30261237,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.5,18,30261238,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,18,30261238,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+0.5,19,30261239,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,19,30261239,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,20,30261240,mixed,-0.3711942850320271,0.3407830401516553,0.27604836613659833,-1.0391167702713386,0.2967282002072844,True,128,
+0.5,20,30261240,block_fixed,-0.3991503957711837,0.2952675918295704,0.17643099743514035,-0.9778642415590149,0.17956345001664742,True,128,
+0.5,21,30261241,mixed,0.023854854033808628,0.3481663245524645,0.9453751350189985,-0.6585386027187053,0.7062483107863226,True,128,
+0.5,21,30261241,block_fixed,0.0334707880321542,0.30502770068506,0.9126232515731696,-0.564372519597627,0.6313140956619354,True,128,
+0.5,22,30261242,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,22,30261242,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+0.5,23,30261243,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+0.5,23,30261243,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+0.5,24,30261244,mixed,-1.2019106260972479,0.33540721486425246,0.0003391025714483106,-1.8592966873860701,-0.5445245648084256,True,126,
+0.5,24,30261244,block_fixed,-1.2081815155429885,0.3020927966135208,6.351074719855754e-05,-1.8002725168944727,-0.6160905141915042,True,126,
+1.0,0,40261220,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,0,40261220,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+1.0,1,40261221,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,1,40261221,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,2,40261222,mixed,-0.5940799902783813,0.2733362619237235,0.02974721011317385,-1.1298092193176863,-0.05835076123907634,True,123,
+1.0,2,40261222,block_fixed,-0.5962205507607958,0.2596531690702323,0.0216633603900386,-1.1051314106101406,-0.08730969091145102,True,123,
+1.0,3,40261223,mixed,-0.8302377834137813,0.27911030161634387,0.0029338356170737845,-1.377283922295927,-0.2831916445316357,True,127,
+1.0,3,40261223,block_fixed,-0.833784218384136,0.26261460320142754,0.0014987021981500166,-1.3484993824732112,-0.3190690542950608,True,127,
+1.0,4,40261224,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,4,40261224,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+1.0,5,40261225,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,5,40261225,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+1.0,6,40261226,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,6,40261226,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,7,40261227,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,7,40261227,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,8,40261228,mixed,-1.6658834137085252,0.37232139434408157,7.665645699723097e-06,-2.3956199372966602,-0.9361468901203903,True,125,
+1.0,8,40261228,block_fixed,-1.6514813989258554,0.3261704680387425,4.1217688834741243e-07,-2.2907637691023637,-1.0121990287493472,True,125,
+1.0,9,40261229,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,9,40261229,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+1.0,10,40261230,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,10,40261230,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+1.0,11,40261231,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,11,40261231,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,12,40261232,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,12,40261232,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+1.0,13,40261233,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,13,40261233,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,14,40261234,mixed,-0.9617734050396208,0.3037115649794505,0.00154161843791879,-1.5570371340876403,-0.36650967599160145,True,127,
+1.0,14,40261234,block_fixed,-0.9659455778160841,0.2703945587487048,0.00035378425913327034,-1.4959091745791455,-0.4359819810530229,True,127,
+1.0,15,40261235,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,15,40261235,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+1.0,16,40261236,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,16,40261236,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,17,40261237,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,17,40261237,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+1.0,18,40261238,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,18,40261238,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,19,40261239,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,19,40261239,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+1.0,20,40261240,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,20,40261240,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,21,40261241,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,21,40261241,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+1.0,22,40261242,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,22,40261242,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,23,40261243,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,23,40261243,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+1.0,24,40261244,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+1.0,24,40261244,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+2.0,0,50261220,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,0,50261220,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+2.0,1,50261221,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,1,50261221,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+2.0,2,50261222,mixed,-1.6917003134625193,0.3889963578404706,1.3683161661192605e-05,-2.454119164947097,-0.9292814619779418,True,127,
+2.0,2,50261222,block_fixed,-1.6897784072454891,0.35578401454267833,2.0397056267058508e-06,-2.3871022620242135,-0.9924545524667647,True,127,
+2.0,3,50261223,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,3,50261223,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+2.0,4,50261224,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,4,50261224,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+2.0,5,50261225,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,5,50261225,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+2.0,6,50261226,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,6,50261226,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+2.0,7,50261227,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,7,50261227,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+2.0,8,50261228,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,8,50261228,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+2.0,9,50261229,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,9,50261229,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+2.0,10,50261230,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,10,50261230,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+2.0,11,50261231,mixed,-1.2680799422161524,0.39278964734773275,0.0012448716194426326,-2.0379335045178975,-0.49822637991440744,True,124,
+2.0,11,50261231,block_fixed,-1.2163428096203885,0.3499082781153827,0.0005086181052493266,-1.9021504326189635,-0.5305351866218136,True,124,
+2.0,12,50261232,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,12,50261232,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+2.0,13,50261233,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,13,50261233,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+2.0,14,50261234,mixed,-1.9761757096281114,0.35213457693803013,2.0001304804984517e-08,-2.666346798137899,-1.2860046211183236,True,128,
+2.0,14,50261234,block_fixed,-1.9745687356193249,0.3095600549685864,1.7868033352623003e-10,-2.5812952944099936,-1.3678421768286562,True,128,
+2.0,15,50261235,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,15,50261235,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+2.0,16,50261236,mixed,-2.1679075153903886,0.3933373339122302,3.556404261852022e-08,-2.938834523633365,-1.3969805071474122,True,127,
+2.0,16,50261236,block_fixed,-2.179512909410723,0.35079238520015776,5.194489515622465e-10,-2.8670533504539337,-1.4919724683675124,True,127,
+2.0,17,50261237,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,17,50261237,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+2.0,18,50261238,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,18,50261238,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+2.0,19,50261239,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,19,50261239,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+2.0,20,50261240,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,20,50261240,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+2.0,21,50261241,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,21,50261241,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+2.0,22,50261242,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,22,50261242,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+2.0,23,50261243,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,23,50261243,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+2.0,24,50261244,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+2.0,24,50261244,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+3.0,0,60261220,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,0,60261220,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+3.0,1,60261221,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,1,60261221,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+3.0,2,60261222,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,2,60261222,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+3.0,3,60261223,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,3,60261223,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+3.0,4,60261224,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,4,60261224,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+3.0,5,60261225,mixed,-3.154751943063933,0.3306227698994606,1.4031052356927215e-21,-3.8027606645357492,-2.5067432215921164,False,126,
+3.0,5,60261225,block_fixed,-3.170452081870295,0.2975416000671476,1.6437353483794613e-26,-3.7536229019043246,-2.5872812618362655,True,126,
+3.0,6,60261226,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,6,60261226,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+3.0,7,60261227,mixed,-2.5046762952354347,0.31764376132255695,3.1409780364119387e-15,-3.127246627341483,-1.8821059631293862,True,127,
+3.0,7,60261227,block_fixed,-2.5095549054486597,0.2841965365659779,1.0434861857479863e-18,-3.066569881648997,-1.9525399292483225,True,127,
+3.0,8,60261228,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,8,60261228,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+3.0,9,60261229,mixed,-2.5339135104038557,0.3617118233965922,2.4639062470787e-12,-3.242855657043489,-1.8249713637642224,True,127,
+3.0,9,60261229,block_fixed,-2.5216333024723703,0.3238366423783156,6.875761343714204e-15,-3.1563414584082463,-1.8869251465364942,True,127,
+3.0,10,60261230,mixed,-3.4099678045104445,0.43774311936536914,6.707112688655732e-15,-4.267928552946786,-2.5520070560741033,True,128,
+3.0,10,60261230,block_fixed,-3.4106145828703665,0.38982651987784095,2.1514229199071486e-18,-4.174660522049522,-2.646568643691211,True,128,
+3.0,11,60261231,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,11,60261231,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+3.0,12,60261232,mixed,,,,,,False,125,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,12,60261232,block_fixed,,,,,,False,125,The weights and list don't have the same length.
+3.0,13,60261233,mixed,,,,,,False,124,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,13,60261233,block_fixed,,,,,,False,124,The weights and list don't have the same length.
+3.0,14,60261234,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,14,60261234,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+3.0,15,60261235,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,15,60261235,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+3.0,16,60261236,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,16,60261236,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+3.0,17,60261237,mixed,,,,,,False,125,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,17,60261237,block_fixed,,,,,,False,125,The weights and list don't have the same length.
+3.0,18,60261238,mixed,,,,,,False,126,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,18,60261238,block_fixed,,,,,,False,126,The weights and list don't have the same length.
+3.0,19,60261239,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,19,60261239,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+3.0,20,60261240,mixed,,,,,,False,128,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,20,60261240,block_fixed,,,,,,False,128,The weights and list don't have the same length.
+3.0,21,60261241,mixed,,,,,,False,127,"factor contains missing values
+    height_day21_mm ~ C(treatment) + baseline_centered
+                                     ^^^^^^^^^^^^^^^^^"
+3.0,21,60261241,block_fixed,,,,,,False,127,The weights and list don't have the same length.
+3.0,22,60261242,mixed,-3.843769779226353,0.3357322501988109,2.3810886533135746e-30,-4.501792898064613,-3.1857466603880935,True,126,
+3.0,22,60261242,block_fixed,-3.8499295013261365,0.2945371383404274,4.815298789002009e-39,-4.427211684582866,-3.2726473180694073,True,126,
+3.0,23,60261243,mixed,-3.8362017655642955,0.3490866712740841,4.304738398193249e-28,-4.5203990687444735,-3.1520044623841175,True,127,
+3.0,23,60261243,block_fixed,-3.833763675853536,0.31216236719604656,1.1413108250268173e-34,-4.445590672886555,-3.221936678820517,True,127,
+3.0,24,60261244,mixed,-3.122126638822083,0.3702909413513925,3.411160752285119e-17,-3.8478835476722457,-2.39636972997192,True,126,
+3.0,24,60261244,block_fixed,-3.130400492003121,0.3299684023533617,2.3784618106705705e-21,-3.777126676651932,-2.4836743073543106,True,126,

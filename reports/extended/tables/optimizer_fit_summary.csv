@@ -1,0 +1,11 @@
+true_effect,optimizer,attempted,fit_successes,converged_fits,warning_fits,block_boundary_fits,tray_boundary_fits,mean_iterations,mean_function_calls,mean_gradient_norm,fit_success_rate,convergence_rate_all,convergence_rate_successful,warning_rate,block_boundary_rate,tray_boundary_rate
+0.0,lbfgs,1000,1000,951,193,57,1,,,,1.0,0.951,0.951,0.193,0.057,0.001
+0.0,powell,1000,1000,1000,156,115,23,,,,1.0,1.0,1.0,0.156,0.115,0.023
+0.5,lbfgs,1000,1000,940,221,65,1,,,,1.0,0.94,0.94,0.221,0.065,0.001
+0.5,powell,1000,1000,1000,173,134,23,,,,1.0,1.0,1.0,0.173,0.134,0.023
+1.0,lbfgs,1000,1000,939,216,64,1,,,,1.0,0.939,0.939,0.216,0.064,0.001
+1.0,powell,1000,1000,1000,180,142,14,,,,1.0,1.0,1.0,0.18,0.142,0.014
+2.0,lbfgs,1000,1000,933,229,66,0,,,,1.0,0.933,0.933,0.229,0.066,0.0
+2.0,powell,1000,1000,1000,186,141,15,,,,1.0,1.0,1.0,0.186,0.141,0.015
+3.0,lbfgs,1000,1000,961,211,71,3,,,,1.0,0.961,0.961,0.211,0.071,0.003
+3.0,powell,1000,1000,1000,184,142,22,,,,1.0,1.0,1.0,0.184,0.142,0.022

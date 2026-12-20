@@ -1,0 +1,4 @@
+seedling_id,block_id,tray_id,treatment,position,height_day0_mm,height_day21_mm,growth_mm,endpoint_status
+S048,B03,T012,Water,4,,54.932,,Missing Day 0
+S076,B05,T019,Additive,3,,51.208,,Missing Day 0
+S083,B06,T021,Additive,1,,49.996,,Missing Day 0

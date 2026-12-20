@@ -1,0 +1,2 @@
+estimand,estimate_mm,standard_error,ci95_lower,ci95_upper,paired_t,degrees_freedom,p_value,n_blocks,n_trays,n_seedlings
+Additive minus Water,-0.3626354166666671,0.36132061426664075,-1.2170229037619675,0.49175207042863345,-1.0036388801195162,7,0.3489772422089866,8,32,125

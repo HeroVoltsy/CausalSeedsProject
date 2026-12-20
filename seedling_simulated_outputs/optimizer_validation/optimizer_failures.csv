@@ -1,0 +1,1 @@
+true_effect,replicate,seed,optimizer,fit_success,converged,estimate,se,z_statistic,p_value,ci_low,ci_high,block_variance,tray_variance,residual_variance,log_likelihood,iterations,function_calls,warnflag,gradient_norm,warning_count,warning_categories,warning_messages,error,n,n_trays,n_blocks,block_boundary,tray_boundary

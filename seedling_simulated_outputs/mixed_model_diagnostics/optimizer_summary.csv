@@ -1,0 +1,11 @@
+true_effect,converged,n,mean_iterations,median_iterations,max_iterations,mean_function_calls,mean_warnflag
+0.0,False,2,,,,,
+0.0,True,98,,,,,
+0.5,False,10,,,,,
+0.5,True,90,,,,,
+1.0,False,3,,,,,
+1.0,True,97,,,,,
+2.0,False,5,,,,,
+2.0,True,95,,,,,
+3.0,False,4,,,,,
+3.0,True,96,,,,,

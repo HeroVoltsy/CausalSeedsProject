@@ -1,0 +1,362 @@
+
+\documentclass[10pt,a4paper]{article}
+
+
+\usepackage[margin=0.65in,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!50!black,
+    urlcolor=blue!50!black
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlist{nosep,leftmargin=*}
+\captionsetup{font=small,labelfont=bf}
+\renewcommand{\arraystretch}{1.12}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small Module 1 | Seedling Pilot}
+\rhead{\small Candidate: DL26-0182}
+\cfoot{\thepage}
+
+\newcommand{\candidate}{DL26-0182}
+\newcommand{\project}{Seven-Day Seedling Additive Pilot}
+
+\title{\vspace{-1.2cm}
+\textbf{\project}\\
+\large Module 1: Study Audit, Hypotheses and Analysis Plan}
+\author{Candidate reference: \candidate}
+\date{20 December 2026}
+
+\begin{document}
+
+\maketitle
+\vspace{-0.7cm}
+
+\begin{center}
+\small
+\textit{A scientific planning memo based on the supplied fictional teaching dataset}
+\end{center}
+
+\section{Research question and scope}
+
+The primary question is:
+
+\textit{Among the seedlings in this single-greenhouse, seven-day pilot,
+was tray-level application of the nutrient additive associated with
+greater mean seedling stem-height growth than water alone?}
+
+For each seedling, growth is defined as
+\[
+G_{ij}=H_{ij,7}-H_{ij,0},
+\]
+where \(H_{ij,0}\) and \(H_{ij,7}\) are the day-0 and day-7 stem heights
+in millimetres for seedling \(i\) in tray \(j\).
+
+The treatment was applied to the entire tray. Therefore, the
+\textbf{tray is the experimental unit}, while the seedling is the
+observational unit. The 48 recorded seedlings do not represent 48
+independent treatment assignments: there were only 12 trays, six per
+treatment. Seedlings sharing a tray may have correlated growth because
+they shared soil and routine watering.
+
+The allocation was not random. The operator preferentially assigned
+trays with shorter-looking seedlings to the additive after observing
+their starting heights. Consequently, the primary result is a
+\textbf{descriptive association within this pilot}, not an identified
+causal effect. Generalisation beyond this one seed lot, greenhouse and
+seven-day period is not supported.
+
+\section{Record audit and design reconstruction}
+
+The dataset contains 48 seedling records across 12 trays, with four
+seedlings per tray. There were six additive trays and six water trays.
+Each of the three shelves contained four trays, with two trays per
+treatment on each shelf.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Compact data and design checks}
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+\textbf{Check} & \textbf{Finding} \\
+\midrule
+Recorded rows / unique seedlings & 48 / 48 \\
+Unique trays & 12 \\
+Seedlings per tray & 4 in each tray \\
+Treatment assignments & 6 Additive; 6 Water trays \\
+Shelf allocation & 4 trays per shelf \\
+Treatment allocation within each shelf & 2 Additive; 2 Water trays \\
+Duplicate seedling IDs & None detected \\
+Missing day-0 heights & 0 \\
+Missing day-7 heights & 2 \\
+Complete paired observations & 46 of 48 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The two missing day-7 records were:
+\begin{itemize}
+    \item S007, tray T02, Water, Lower shelf: the note records a bent stem.
+    \item S042, tray T11, Additive, Upper shelf: no reason was recorded.
+\end{itemize}
+
+A missing final height is not zero growth, death or evidence of no
+response. Both records are excluded from the paired-growth summaries;
+their missingness is retained and reported rather than imputed as zero.
+
+Baseline heights ranged from 34.7 to 46.9 mm. The overall baseline
+mean was approximately 41.27 mm. Among complete paired observations,
+the additive group had a lower mean baseline height than the water
+group (38.413 versus 44.300 mm). This imbalance is consistent with
+the documented preferential allocation of shorter-looking trays to
+the additive group and is an important threat to comparability.
+
+\section{Hypotheses and competing explanations}
+
+Let \(\Delta\) denote the difference in mean tray-level growth,
+defined as additive minus water.
+
+The directional hypothesis is:
+\[
+H_1:\Delta>0,
+\qquad
+H_0:\Delta\leq 0.
+\]
+
+The team also specified a 3 mm difference as a planning benchmark
+for follow-up. This is an invented decision threshold for this
+exercise, not an established biological cutoff. A positive difference
+(\(\Delta>0\)) is not the same claim as a difference of at least
+3 mm (\(\Delta\geq 3\)).
+
+A competing explanation is baseline confounding: shorter-looking
+seedlings were preferentially assigned to additive, and initial
+height may be associated with subsequent growth. Shelf position may
+also matter, although actual light and temperature were not measured.
+Finally, the operator knew the treatment labels while measuring
+day-7 heights, so observer-related measurement differences cannot
+be ruled out.
+
+Because treatment-outcome summaries have now been examined, this
+hypothesis is informed by the observed data and should not be
+described as a preregistered hypothesis.
+
+\section{Descriptive findings}
+
+Among the 46 seedlings with complete paired measurements, mean
+growth was 10.057 mm in the additive group and 7.335 mm in the
+water group. The seedling-weighted difference was approximately
+2.722 mm.
+
+The primary comparison gives equal weight to each tray by first
+summarising growth within each tray and then comparing the six
+additive tray means with the six water tray means.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Observed growth summaries}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Treatment} & \textbf{Seedlings} &
+\textbf{Baseline mean} & \textbf{Day-7 mean} &
+\textbf{Growth mean} \\
+& & \textbf{(mm)} & \textbf{(mm)} & \textbf{(mm)} \\
+\midrule
+Additive & 23 & 38.413 & 48.470 & 10.057 \\
+Water    & 23 & 44.300 & 51.635 & 7.335 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The equal-weight tray-level contrast was:
+\[
+\widehat{\Delta}_{\mathrm{tray}}
+=10.057-7.335
+\approx 2.721\text{ mm}.
+\]
+
+The descriptive 95\% Welch interval was
+\[
+[0.998,\;4.444]\text{ mm},
+\]
+based on six tray summaries per treatment (Welch degrees of freedom
+approximately 9.27). This interval quantifies sampling uncertainty
+under the tray-summary comparison; it is \textbf{not a causal
+confidence interval}. It does not account for the bias that may arise
+from nonrandom treatment allocation or unmeasured confounding.
+
+The point estimate is positive but below the 3 mm planning benchmark.
+The descriptive interval includes values both below and above 3 mm.
+Thus, these data do not establish that the additive achieves the
+benchmark. Nor does the positive observed contrast establish that
+the additive caused the difference.
+
+\section{Analysis plan and limitations}
+
+The following approach is appropriate for describing this pilot:
+
+\begin{enumerate}
+    \item Preserve the day-0/day-7 pairing and calculate growth as
+    day 7 minus day 0 for each seedling with both measurements.
+    \item Summarise seedling growth within each tray. Use the tray
+    summaries as the primary units in the treatment comparison.
+    \item Report the equal-weight tray contrast and its descriptive
+    uncertainty. Do not treat individual seedlings as independent
+    treatment replicates.
+    \item Display baseline heights by treatment to make the initial
+    imbalance visible. Examine tray-level growth by shelf and
+    treatment-by-shelf summaries as descriptive checks.
+    \item Conduct a missing-data sensitivity analysis. In particular,
+    compare the complete-case result with plausible alternative
+    assumptions for the two unobserved day-7 heights. Do not replace
+    missing values with zero.
+\end{enumerate}
+
+The five figures generated for this report show baseline distributions,
+growth by tray, shelf-level patterns, the tray-level contrast and the
+relationship between baseline height and subsequent growth. They
+support inspection of the data but do not remove the limitations of
+the allocation process.
+
+The main limitations are nonrandom allocation, baseline imbalance,
+only six independently treated trays per group, unmeasured
+environmental conditions, unblinded measurement, an unspecified
+additive formula and concentration, and two missing final measurements.
+Adjustment for recorded baseline height or shelf could help describe
+the data, but cannot guarantee removal of unmeasured confounding.
+
+\section{Three priority questions for the team}
+
+\begin{enumerate}
+    \item \textbf{What were the additive's exact formulation,
+    concentration and preparation procedure?}
+    This is necessary to define the intervention and reproduce it.
+
+    \item \textbf{How were trays selected for additive, and what
+    information did the operator use?}
+    This would clarify the allocation mechanism and the likely
+    extent of baseline selection bias.
+
+    \item \textbf{Why was the day-7 height for S042 not recorded,
+    and what happened to that seedling?}
+    This would help assess whether missingness may be related to
+    treatment or outcome. The bent-stem note for S007 should also
+    be clarified.
+\end{enumerate}
+
+\section{Decision and recommendation}
+
+The strongest supportable statement is that the observed additive
+trays had greater average growth than the water trays in this
+fictional pilot, with an equal-weight descriptive difference of
+approximately 2.72 mm. The design does not establish that the
+additive caused greater growth, and the observed difference does not
+meet the 3 mm planning benchmark as a point estimate.
+
+\textbf{Recommendation:} do not make a real-world efficacy
+recommendation from this pilot. If the team wishes to investigate
+the additive, conduct a better-controlled follow-up: randomise trays
+within shelf blocks, use a documented and standardised formulation,
+increase the number of independently assigned trays, blind outcome
+measurement where feasible, and record environmental conditions and
+all missing observations.
+
+\section{Scientific decision log}
+
+\textbf{Decision log}
+\begin{itemize}
+    \item Initially, a seedling-level comparison could appear to
+    provide 46 independent observations. Reconstructing the treatment
+    procedure showed that trays, not seedlings, received treatment;
+    the primary comparison was therefore changed to tray-level
+    summaries.
+    \item The positive observed difference could be interpreted as
+    evidence of additive efficacy. Reviewing the allocation record
+    and baseline imbalance changed the interpretation to a
+    descriptive association.
+    \item Missing day-7 measurements were retained as missing rather
+    than assigned zero, because absence of a measurement does not
+    establish zero growth.
+\end{itemize}
+
+\vspace{4pt}
+\hrule
+\vspace{4pt}
+\small
+\textit{Data provenance: The supplied Module 1 pilot records are
+fictional teaching data generated for this exercise. They are not
+independent biological observations and cannot support a real
+product recommendation.}
+
+\clearpage
+\appendix
+\section*{Appendix: Generated diagnostic figures}
+
+The following figures are diagnostic displays from the Part A
+analysis. They are included to make the descriptive patterns
+inspectable; none resolves the nonrandom allocation.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]
+    {reports/module1/figures/fig01_baseline.pdf}
+    \caption{Baseline height by treatment}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]
+    {reports/module1/figures/fig02_growth_by_tray.pdf}
+    \caption{Growth by tray}
+\end{subfigure}
+
+\vspace{0.3cm}
+
+\begin{subfigure}[t]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]
+    {reports/module1/figures/fig03_shelf_growth.pdf}
+    \caption{Growth by shelf and treatment}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]
+    {reports/module1/figures/fig04_tray_contrast.pdf}
+    \caption{Equal-weight tray-level contrast}
+\end{subfigure}
+\caption{Descriptive diagnostic figures for the seven-day pilot.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth,height=0.62\textheight,keepaspectratio]
+{reports/module1/figures/fig05_baseline_growth.pdf}
+\caption{Baseline height versus subsequent growth. This association
+is descriptive and does not establish a causal mechanism.}
+\end{figure}
+
+\end{document}

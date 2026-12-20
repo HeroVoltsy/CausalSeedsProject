@@ -1,0 +1,455 @@
+\documentclass[11pt,a4paper]{article}
+
+% ------------------------------------------------------------------
+% PACKAGES
+% ------------------------------------------------------------------
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{siunitx}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!45!black,
+    urlcolor=blue!45!black,
+    citecolor=blue!45!black
+}
+
+\graphicspath{{reports/extended/figures/}}
+
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+
+% ------------------------------------------------------------------
+% TITLE
+% ------------------------------------------------------------------
+
+\title{
+\textbf{Numerical Stability and Inferential Performance of a\\
+Baseline-Adjusted Mixed-Effects Model}\\[0.4em]
+\large Monte Carlo Optimizer Validation in a Synthetic Seedling Experiment
+}
+
+\author{
+CausalSeedsProject\\
+Candidate reference: DL26-0182
+}
+
+\date{20 December 2026}
+
+\begin{document}
+
+\maketitle
+
+% ------------------------------------------------------------------
+% ABSTRACT
+% ------------------------------------------------------------------
+
+\begin{abstract}
+
+This report evaluates the numerical stability and inferential
+performance of a baseline-adjusted mixed-effects model under two
+numerical optimizers, L-BFGS and Powell.
+
+The validation uses 5,000 synthetic datasets across five known
+treatment-effect scenarios, with 1,000 datasets per scenario.
+The simulated design contains 32 trays and 128 seedlings, with
+a nominal missing-observation rate of 1\%.
+
+Both optimizers achieved a 100\% fit success rate. Powell
+converged on all attempted fits, whereas L-BFGS had convergence
+rates between 93.3\% and 96.1\%.
+
+Paired treatment-effect estimates were nearly identical,
+indicating that optimizer choice had negligible influence on
+point estimates in this experiment.
+
+However, inferential calibration remains an important concern.
+The observed null rejection rates were above the nominal 5\%
+level, and confidence-interval coverage was below the nominal
+95\% target.
+
+These findings distinguish numerical optimizer stability
+from the inferential calibration of the fitted model.
+
+\end{abstract}
+
+% ------------------------------------------------------------------
+\section{Purpose and Scope}
+% ------------------------------------------------------------------
+
+The purpose of this validation is to assess whether the
+numerical optimizer materially changes estimation or inference
+for the project's specified mixed-effects model.
+
+The comparison is deliberately narrow: both optimizers fit
+the same statistical specification to matched synthetic
+datasets.
+
+Accordingly, this is an optimizer-robustness study, not a
+comparison of two different causal estimators.
+
+The broader extended project may contain multiple proposed
+causal models. The present results constitute a separate
+methodological component: checking whether the fitted mixed
+model behaves consistently under alternative optimization
+algorithms.
+
+% ------------------------------------------------------------------
+\section{Synthetic Experimental Design}
+% ------------------------------------------------------------------
+
+The simulation contains 32 trays and 128 seedlings,
+corresponding to four seedlings per tray.
+
+Five true treatment effects were examined:
+
+\[
+\tau \in
+\{0,\ 0.5,\ 1,\ 2,\ 3\}
+\text{ mm}.
+\]
+
+For each value of $\tau$, 1,000 datasets were generated,
+yielding 5,000 datasets in total.
+
+The nominal missingness setting was 0.01.
+
+The treatment contrast is defined as:
+
+\[
+\tau =
+\mu_{\text{Additive}}
+-
+\mu_{\text{Water}}.
+\]
+
+The target parameter is the adjusted Additive--Water
+difference under the simulated design.
+
+% ------------------------------------------------------------------
+\section{Statistical Model}
+% ------------------------------------------------------------------
+
+The optimizer validation concerns a baseline-adjusted
+linear mixed-effects model.
+
+A general representation is:
+
+\[
+Y_{ij}
+=
+\beta_0
++
+\beta_1 T_{ij}
++
+\beta_2 B_{ij}
++
+u_{b(i)}
++
+v_{t(i)}
++
+\epsilon_{ij},
+\]
+
+where:
+
+\begin{itemize}
+    \item $Y_{ij}$ denotes the outcome for seedling $j$
+    in the corresponding experimental unit;
+    \item $T_{ij}$ denotes treatment assignment;
+    \item $B_{ij}$ denotes centered baseline height;
+    \item $u_{b(i)}$ denotes the block-level random effect;
+    \item $v_{t(i)}$ denotes the tray-level random effect;
+    \item $\epsilon_{ij}$ denotes residual error.
+\end{itemize}
+
+The treatment contrast is represented by $\beta_1$.
+
+The fitted implementation uses block as the grouping factor
+and tray as a variance component. The exact model specification
+should be checked against the final analysis script before
+submission.
+
+% ------------------------------------------------------------------
+\section{Numerical Fitting and Convergence}
+% ------------------------------------------------------------------
+
+All 5,000 fits completed successfully for both optimizers.
+
+However, fit success and optimizer convergence are distinct
+diagnostics.
+
+Powell reported convergence for all 5,000 attempted fits.
+L-BFGS convergence ranged from 0.933 to 0.961 across the
+effect scenarios.
+
+The distinction matters: a model fit can return an estimate
+even when the optimizer does not report formal convergence.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{fig01_fit_success.pdf}
+\caption{
+Successful fit rate by optimizer and true treatment effect.
+}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{fig02_convergence.pdf}
+\caption{
+Formal convergence rate among all attempted fits.
+}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{fig03_warning_boundary.pdf}
+\caption{
+Warning frequency and estimated block-variance boundary
+frequency. Boundary estimates are diagnostic and should not
+automatically be interpreted as optimizer failure.
+}
+\end{figure}
+
+% ------------------------------------------------------------------
+\section{Point-Estimation Performance}
+% ------------------------------------------------------------------
+
+The Monte Carlo mean estimates were close to the generating
+effects.
+
+Across non-null scenarios, absolute bias was small for both
+optimizers.
+
+At the null scenario, the mean estimate was approximately
+0.028 mm for each optimizer.
+
+At the largest simulated effect, the mean estimate was
+approximately 3.011 mm.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{fig04_bias.pdf}
+\caption{
+Monte Carlo bias in the estimated Additive--Water contrast.
+}
+\end{figure}
+
+Empirical standard deviations were approximately
+0.355--0.373 mm across the scenarios.
+
+Mean model-based standard errors were of similar magnitude.
+
+The ratio of mean estimated standard error to empirical
+standard deviation was close to one. However, this alone
+does not establish nominal interval coverage or valid
+Type I error.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{fig05_sd_vs_se.pdf}
+\caption{
+Empirical standard deviation of estimates and mean
+model-based standard error.
+}
+\end{figure}
+
+% ------------------------------------------------------------------
+\section{Inferential Operating Characteristics}
+% ------------------------------------------------------------------
+
+At the null effect, the observed rejection rate was:
+
+\begin{itemize}
+    \item L-BFGS: 0.073;
+    \item Powell: 0.071.
+\end{itemize}
+
+Both are above the nominal 0.05 level, indicating potential
+Type I error inflation under the current Wald inference
+procedure.
+
+For non-zero effects, rejection probability increased with
+the true effect:
+
+\begin{itemize}
+    \item Approximately 0.31 at 0.5 mm;
+    \item Approximately 0.78 at 1 mm;
+    \item 1.00 at 2 mm and 3 mm.
+\end{itemize}
+
+These are empirical operating characteristics under this
+specific data-generating process, model, and inference method.
+They should not be generalized beyond those conditions.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{fig06_rejection_power.pdf}
+\caption{
+Empirical rejection probability. The zero-effect point
+estimates Type I error; non-zero points represent empirical
+statistical power.
+}
+\end{figure}
+
+% ------------------------------------------------------------------
+\subsection{Confidence Interval Coverage}
+% ------------------------------------------------------------------
+
+The empirical coverage of nominal 95\% Wald intervals was
+approximately 0.927--0.946 across the reported settings.
+
+The null coverage was:
+
+\begin{itemize}
+    \item L-BFGS: 0.927;
+    \item Powell: 0.929.
+\end{itemize}
+
+Thus, near-identical optimizer estimates do not imply that
+the inferential procedure is perfectly calibrated.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{fig07_coverage.pdf}
+\caption{
+Empirical coverage of nominal 95\% Wald confidence intervals.
+}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{fig08_ci_width.pdf}
+\caption{
+Mean width of nominal 95\% confidence intervals.
+}
+\end{figure}
+
+% ------------------------------------------------------------------
+\section{Paired Optimizer Agreement}
+% ------------------------------------------------------------------
+
+Because each optimizer was applied to the same simulated
+datasets, their estimates can be compared in a paired manner.
+
+Mean absolute differences were approximately
+0.00026--0.00035 mm.
+
+The 95th percentile absolute difference was below
+0.002 mm in every scenario.
+
+The maximum observed difference ranged from approximately
+0.011 to 0.022 mm.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{fig09_optimizer_agreement.pdf}
+\caption{
+Paired absolute differences between L-BFGS and Powell
+treatment-effect estimates.
+}
+\end{figure}
+
+This provides strong evidence that, for the present model
+and simulation settings, optimizer choice has negligible
+practical impact on the treatment-effect point estimate.
+
+Powell produced a higher formal convergence rate, but the
+point estimates were already extremely close between
+optimizers.
+
+% ------------------------------------------------------------------
+\section{Summary Tables}
+% ------------------------------------------------------------------
+
+\subsection{Fit and Convergence Diagnostics}
+
+\input{reports/extended/tables/table_fit.tex}
+
+\subsection{Inferential Performance}
+
+\input{reports/extended/tables/table_inference.tex}
+
+\subsection{Paired Optimizer Agreement}
+
+\input{reports/extended/tables/table_paired.tex}
+
+% ------------------------------------------------------------------
+\section{Interpretation and Limitations}
+% ------------------------------------------------------------------
+
+The main finding is a separation between numerical stability
+and inferential calibration.
+
+Both optimizers returned successful fits for all simulated
+datasets, and their paired treatment-effect estimates were
+nearly indistinguishable.
+
+Powell had a higher formal convergence rate.
+
+However, both optimizers showed similar null rejection rates
+above 0.05 and confidence-interval coverage below 0.95 in
+the reported experiment.
+
+Several limitations qualify these results:
+
+\begin{itemize}
+
+    \item The evidence is conditional on the implemented
+    synthetic data-generating process, selected effect sizes,
+    missingness mechanism, and assumed random-effects structure.
+
+    \item The inference summaries use the successful-fit
+    subset. The converged-only results should be retained as
+    a sensitivity analysis, particularly for L-BFGS.
+
+    \item Boundary estimates and warnings require inspection
+    of the raw diagnostics. They are not interchangeable
+    with failed fits.
+
+    \item The simulation does not establish biological
+    efficacy. All observations and treatment effects are
+    synthetic.
+
+    \item The present optimizer comparison does not substitute
+    for a comparison between two distinct causal model
+    specifications.
+
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section{Conclusion}
+% ------------------------------------------------------------------
+
+For the current baseline-adjusted mixed-effects model,
+L-BFGS and Powell produced virtually identical treatment-effect
+estimates across 5,000 matched synthetic datasets.
+
+Powell achieved a higher formal convergence rate, while
+both optimizers exhibited similar inferential operating
+characteristics.
+
+The most consequential issue identified by this validation
+is therefore not optimizer-dependent point estimation,
+but the calibration of the Wald-based inferential procedure
+under the simulated design.
+
+The results support retaining optimizer choice as a
+numerical robustness diagnostic while investigating
+alternative inferential procedures and variance estimation
+strategies.
+
+\end{document}

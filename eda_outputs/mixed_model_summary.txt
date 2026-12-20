@@ -1,0 +1,18 @@
+             Mixed Linear Model Regression Results
+================================================================
+Model:               MixedLM    Dependent Variable:    growth_mm
+No. Observations:    46         Method:                REML     
+No. Groups:          12         Scale:                 0.8172   
+Min. group size:     3          Log-Likelihood:        -70.0945 
+Max. group size:     4          Converged:             Yes      
+Mean group size:     3.8                                        
+----------------------------------------------------------------
+                      Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+----------------------------------------------------------------
+Intercept             16.309    4.498  3.626 0.000  7.494 25.124
+C(treatment)[T.Water] -1.749    1.044 -1.676 0.094 -3.795  0.297
+C(shelf)[T.Middle]    -0.415    0.976 -0.425 0.671 -2.327  1.498
+C(shelf)[T.Upper]      1.534    1.051  1.460 0.144 -0.526  3.594
+height_day0_mm        -0.172    0.119 -1.440 0.150 -0.406  0.062
+Group Var              1.670    1.185                           
+================================================================

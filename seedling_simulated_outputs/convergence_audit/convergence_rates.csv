@@ -1,0 +1,6 @@
+true_effect_mm,replicates,fit_successes,converged,nonconverged,convergence_rate
+0.0,1000,1000,951,49,0.951
+0.5,1000,1000,940,60,0.94
+1.0,1000,1000,939,61,0.939
+2.0,1000,1000,933,67,0.933
+3.0,1000,1000,961,39,0.961

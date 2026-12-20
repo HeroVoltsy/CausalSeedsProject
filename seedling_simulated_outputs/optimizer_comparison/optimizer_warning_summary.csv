@@ -1,0 +1,54 @@
+true_effect,optimizer,warning_categories,count
+0.0,bfgs,,80
+0.0,bfgs,ConvergenceWarning,20
+0.0,cg,,81
+0.0,cg,ConvergenceWarning,18
+0.0,cg,ConvergenceWarning; SingularMatrixWarning,1
+0.0,lbfgs,,90
+0.0,lbfgs,ConvergenceWarning,8
+0.0,lbfgs,ConvergenceWarning; SingularMatrixWarning,2
+0.0,powell,,92
+0.0,powell,ConvergenceWarning,8
+0.5,bfgs,,70
+0.5,bfgs,ConvergenceWarning,27
+0.5,bfgs,ConvergenceWarning; SingularMatrixWarning,3
+0.5,cg,,70
+0.5,cg,ConvergenceWarning,27
+0.5,cg,ConvergenceWarning; SingularMatrixWarning,3
+0.5,lbfgs,,75
+0.5,lbfgs,ConvergenceWarning,23
+0.5,lbfgs,ConvergenceWarning; SingularMatrixWarning,2
+0.5,powell,,82
+0.5,powell,ConvergenceWarning,18
+1.0,bfgs,,76
+1.0,bfgs,ConvergenceWarning,23
+1.0,bfgs,ConvergenceWarning; SingularMatrixWarning,1
+1.0,cg,,73
+1.0,cg,ConvergenceWarning,23
+1.0,cg,ConvergenceWarning; SingularMatrixWarning,4
+1.0,lbfgs,,80
+1.0,lbfgs,ConvergenceWarning,16
+1.0,lbfgs,ConvergenceWarning; SingularMatrixWarning,4
+1.0,powell,,85
+1.0,powell,ConvergenceWarning,15
+2.0,bfgs,,77
+2.0,bfgs,ConvergenceWarning,22
+2.0,bfgs,ConvergenceWarning; SingularMatrixWarning,1
+2.0,cg,,76
+2.0,cg,ConvergenceWarning,20
+2.0,cg,ConvergenceWarning; SingularMatrixWarning,4
+2.0,lbfgs,,83
+2.0,lbfgs,ConvergenceWarning,16
+2.0,lbfgs,ConvergenceWarning; SingularMatrixWarning,1
+2.0,powell,,86
+2.0,powell,ConvergenceWarning,14
+3.0,bfgs,,71
+3.0,bfgs,ConvergenceWarning,28
+3.0,bfgs,ConvergenceWarning; SingularMatrixWarning,1
+3.0,cg,,76
+3.0,cg,ConvergenceWarning,24
+3.0,lbfgs,,81
+3.0,lbfgs,ConvergenceWarning,18
+3.0,lbfgs,ConvergenceWarning; SingularMatrixWarning,1
+3.0,powell,,82
+3.0,powell,ConvergenceWarning,18

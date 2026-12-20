@@ -1,0 +1,6 @@
+variable,VIF
+Intercept,1.0
+C(treatment)[T.Water],4.751463746908825
+C(shelf)[T.Middle],1.415991663508469
+C(shelf)[T.Upper],2.4151109381874822
+height_day0_mm,5.792748701068834

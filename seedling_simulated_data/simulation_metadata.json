@@ -1,0 +1,39 @@
+{
+    "dataset_type": "SYNTHETIC_SIMULATION",
+    "not_empirical_data": true,
+    "simulation_start_date": "2026-12-19",
+    "simulation_end_date": "2027-01-09",
+    "study_days": 22,
+    "elapsed_days": 21,
+    "random_seed": 20261220,
+    "treatment_effect_assumption_mm": 0.0,
+    "missingness_rates": {
+        "growth": 0.01,
+        "environment": 0.01,
+        "logger": 0.005
+    },
+    "design": {
+        "blocks": 8,
+        "trays": 32,
+        "seedlings": 128
+    },
+    "model_assumptions": {
+        "baseline_height_mean_mm": 42.0,
+        "baseline_height_sd_mm": 3.5,
+        "mean_daily_growth_mm": 0.46,
+        "individual_growth_sd_mm": 0.065,
+        "tray_growth_effect_sd": 0.035,
+        "block_growth_effect_sd": 0.025,
+        "daily_growth_noise_sd": 0.055,
+        "treatment_effect_distribution": "Constant total endpoint effect divided across 21 days",
+        "environmental_effects": "Illustrative assumed relationships, not empirically calibrated biological coefficients",
+        "missingness": "Independent random missingness at configured rates"
+    },
+    "important_limitations": [
+        "Generated values are not real experimental observations.",
+        "Environmental coefficients are illustrative assumptions.",
+        "The treatment effect is user-specified, not estimated.",
+        "The event log is empty because no incidents are assumed.",
+        "The simulation is not a validated biological growth model."
+    ]
+}

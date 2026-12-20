@@ -1,0 +1,11 @@
+method,true_effect_mm,total_replicates,fit_successes,converged_fits,fit_success_rate,convergence_rate
+block_fixed,0.0,1000,1000,1000,1.0,1.0
+block_fixed,0.5,1000,1000,1000,1.0,1.0
+block_fixed,1.0,1000,1000,1000,1.0,1.0
+block_fixed,2.0,1000,1000,1000,1.0,1.0
+block_fixed,3.0,1000,1000,1000,1.0,1.0
+mixed,0.0,1000,1000,951,1.0,0.951
+mixed,0.5,1000,1000,940,1.0,0.94
+mixed,1.0,1000,1000,939,1.0,0.939
+mixed,2.0,1000,1000,933,1.0,0.933
+mixed,3.0,1000,1000,961,1.0,0.961

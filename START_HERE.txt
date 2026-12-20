@@ -1,0 +1,18 @@
+DataLens.Tools Student Talent Programme 2026
+Module 1: Understand the problem and the data
+Version 1.1
+Release: 18 December 2026
+One-week learning period: 18–25 December 2026
+Holiday-adjusted submission deadline: 28 December 2026
+
+1. Read Module_1_Participant_Guide.pdf, including the worked example.
+2. Read the fictional study protocol in Section 2 of the guide before opening seedling_pilot_data.csv.
+3. Use data_dictionary.csv as the field reference.
+4. Complete Module_1_Response_Template.docx or use its headings in your own two-to-three-page memo.
+5. Reply to the Module 1 email with your candidate reference and memo, as explained in Section 5.
+
+Use Python, R, spreadsheets or any other tool you can explain. No paid software is needed. The LUMA reflection and advanced extension are optional. The core decision log and independent check are required.
+
+Reference discussion is planned by 4 January 2027, and individual feedback by 11 January 2027. If revision is needed, you will receive guidance. Final programme completion: 31 January 2027.
+
+All pilot records are simulated. No real experimental claim is being made.

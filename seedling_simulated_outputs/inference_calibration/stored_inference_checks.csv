@@ -1,0 +1,3 @@
+method,expected_reference,n_checked,max_abs_p_difference,max_abs_lower_difference,max_abs_upper_difference
+mixed,normal,4724,3.885780586188048e-16,1.3322676295501878e-15,1.3322676295501878e-15
+block_fixed,t_df31_existing,5000,4.440892098500626e-16,1.3322676295501878e-15,1.7763568394002505e-15

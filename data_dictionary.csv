@@ -1,0 +1,8 @@
+variable,type,meaning,unit
+seedling_id,Text,Identifier attached to one seedling,Not applicable
+tray_id,Text,Identifier attached to its shared growing tray,Not applicable
+treatment,Category,"Water or Additive, applied to the whole tray",Not applicable
+shelf,Category,"Lower, Middle or Upper greenhouse shelf",Not applicable
+height_day0_mm,Number,Stem height recorded before treatment,mm
+height_day7_mm,Number or blank,Stem height at the seven-day visit; blank means not recorded,mm
+day7_note,Text,Field note recorded at the seven-day visit,Not applicable

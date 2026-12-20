@@ -1,0 +1,28 @@
+true_effect,optimizer,warning_categories,count
+0.0,lbfgs,,807
+0.0,lbfgs,ConvergenceWarning,166
+0.0,lbfgs,ConvergenceWarning; SingularMatrixWarning,27
+0.0,powell,,844
+0.0,powell,ConvergenceWarning,156
+0.5,lbfgs,,779
+0.5,lbfgs,ConvergenceWarning,184
+0.5,lbfgs,ConvergenceWarning; SingularMatrixWarning,36
+0.5,lbfgs,SingularMatrixWarning,1
+0.5,powell,,827
+0.5,powell,ConvergenceWarning,173
+1.0,lbfgs,,784
+1.0,lbfgs,ConvergenceWarning,187
+1.0,lbfgs,ConvergenceWarning; SingularMatrixWarning,29
+1.0,powell,,820
+1.0,powell,ConvergenceWarning,180
+2.0,lbfgs,,771
+2.0,lbfgs,ConvergenceWarning,198
+2.0,lbfgs,ConvergenceWarning; SingularMatrixWarning,30
+2.0,lbfgs,SingularMatrixWarning,1
+2.0,powell,,814
+2.0,powell,ConvergenceWarning,186
+3.0,lbfgs,,789
+3.0,lbfgs,ConvergenceWarning,175
+3.0,lbfgs,ConvergenceWarning; SingularMatrixWarning,36
+3.0,powell,,816
+3.0,powell,ConvergenceWarning,184
